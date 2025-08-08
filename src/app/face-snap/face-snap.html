@@ -1,11 +1,11 @@
 <div class="face-snap-card">
-  <h2>{{ title }}</h2>
-  <img [src]="imageUrl" [alt]="title">
-  <p>{{ description }}</p>
-  <p>Mise en ligne le {{ createdAt }}</p>
+  <h2>{{ faceSnapModel.title }}</h2>
+  <img [src]="faceSnapModel.imageUrl" [alt]="faceSnapModel.title">
+  <p>{{ faceSnapModel.description }}</p>
+  <p>Mise en ligne le {{ faceSnapModel.createdAt }}</p>
   <p>
     <button (click)="onSnap()">{{ snapButtonText }}</button>
-    👌{{ snaps }}</p>
+    👌{{ faceSnapModel.snaps }}</p>
 </div>
 
 
