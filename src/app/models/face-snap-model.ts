@@ -18,4 +18,8 @@ export class FaceSnapModel {
   setLocation(location: string){
     this.location = location;
   }
+  withLocation(location: string): FaceSnapModel {
+    this.setLocation(location);
+    return this;
+  }
 }
