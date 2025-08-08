@@ -6,6 +6,7 @@ import {
   NgStyle,
   UpperCasePipe
 } from '@angular/common';
+import {FaceSnapsService} from '../services/face-snaps.service';
 
 @Component({
   selector: 'app-face-snap',
@@ -24,6 +25,9 @@ export class FaceSnap implements OnInit{
   snapButtonText!: string;
   userHasSnapped!: boolean;
 
+  constructor(private faceSnapsService: FaceSnapsService) {
+  }
+
   ngOnInit() {
 
     this.snapButtonText = 'Oh Snap !';
@@ -39,13 +43,13 @@ export class FaceSnap implements OnInit{
   }
 
   unSnap() {
-    this.faceSnapModel.removeSnap();
+    this.faceSnapsService.snapFaceSnapById(this.faceSnapModel.id, 'unsnap');
     this.snapButtonText = 'Oh Snap !';
     this.userHasSnapped = false;
   }
 
   snap(){
-    this.faceSnapModel.addSnap();
+    this.faceSnapsService.snapFaceSnapById(this.faceSnapModel.id, 'snap');
     this.snapButtonText = 'Oops, unSnap !';
     this.userHasSnapped = true;
   }
