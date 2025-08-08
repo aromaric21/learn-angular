@@ -1,14 +1,9 @@
 import {Component, Input, OnInit} from '@angular/core';
 import {FaceSnapModel} from '../models/face-snap-model';
 import {
-  CurrencyPipe,
   DatePipe,
-  DecimalPipe,
-  LowerCasePipe,
   NgClass,
   NgStyle,
-  PercentPipe,
-  TitleCasePipe,
   UpperCasePipe
 } from '@angular/common';
 
@@ -18,12 +13,7 @@ import {
     NgStyle,
     NgClass,
     UpperCasePipe,
-    LowerCasePipe,
-    TitleCasePipe,
     DatePipe,
-    DecimalPipe,
-    PercentPipe,
-    CurrencyPipe
   ],
   templateUrl: './face-snap.html',
   styleUrl: './face-snap.scss'
@@ -33,7 +23,6 @@ export class FaceSnap implements OnInit{
 
   snapButtonText!: string;
   userHasSnapped!: boolean;
-  myPrice= 336.75;
 
   ngOnInit() {
 
