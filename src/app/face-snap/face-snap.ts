@@ -12,6 +12,8 @@ export class FaceSnap implements OnInit{
   createdAt!: Date;
   snaps!: number;
   imageUrl!: string;
+  snapButtonText!: string;
+  userHasSnapped!: boolean;
 
   ngOnInit() {
     this.title = 'Archibald';
@@ -19,10 +21,20 @@ export class FaceSnap implements OnInit{
     this.createdAt = new Date();
     this.snaps = 10;
     this.imageUrl = 'https://cdn.pixabay.com/photo/2015/05/31/16/03/teddy-bear-792273_1280.jpg';
+    this.snapButtonText = 'Oh Snap !';
+    this.userHasSnapped = false;
   }
 
-  onAddSnap() {
-    this.snaps++;
+  onSnap() {
+    if (this.userHasSnapped) {
+      this.snaps--;
+      this.snapButtonText = 'Oh Snap !';
+      this.userHasSnapped = false;
+    }else {
+      this.snaps++;
+      this.snapButtonText = 'Oops, unSnap !';
+      this.userHasSnapped = true;
+    }
   }
 
 }
