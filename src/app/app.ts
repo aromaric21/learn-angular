@@ -38,6 +38,8 @@ export class App implements OnInit{
       'https://wtop.com/wp-content/uploads/2020/06/HEALTHYFRESH.jpg',
     new Date(),
       256
-      )
+      );
+
+    this.myOtherSnap.setLocation('à la montagne');
   }
 }

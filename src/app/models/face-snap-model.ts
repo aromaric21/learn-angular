@@ -1,4 +1,7 @@
 export class FaceSnapModel {
+
+  location?: string;
+
   constructor(public title: string,
               public description: string,
               public imageUrl: string,
@@ -10,5 +13,9 @@ export class FaceSnapModel {
   }
   removeSnap() {
     this.snaps--;
+  }
+
+  setLocation(location: string){
+    this.location = location;
   }
 }
