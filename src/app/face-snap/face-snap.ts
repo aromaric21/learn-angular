@@ -1,6 +1,15 @@
 import {Component, Input, OnInit} from '@angular/core';
 import {FaceSnapModel} from '../models/face-snap-model';
-import {DatePipe, DecimalPipe, LowerCasePipe, NgClass, NgStyle, TitleCasePipe, UpperCasePipe} from '@angular/common';
+import {
+  DatePipe,
+  DecimalPipe,
+  LowerCasePipe,
+  NgClass,
+  NgStyle,
+  PercentPipe,
+  TitleCasePipe,
+  UpperCasePipe
+} from '@angular/common';
 
 @Component({
   selector: 'app-face-snap',
@@ -11,7 +20,8 @@ import {DatePipe, DecimalPipe, LowerCasePipe, NgClass, NgStyle, TitleCasePipe, U
     LowerCasePipe,
     TitleCasePipe,
     DatePipe,
-    DecimalPipe
+    DecimalPipe,
+    PercentPipe
   ],
   templateUrl: './face-snap.html',
   styleUrl: './face-snap.scss'
@@ -21,7 +31,7 @@ export class FaceSnap implements OnInit{
 
   snapButtonText!: string;
   userHasSnapped!: boolean;
-  myLagerNumber= 4667916.76;
+  myPercentage= 0.3376;
 
   ngOnInit() {
 
