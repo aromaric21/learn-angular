@@ -1,11 +1,12 @@
 import {Component, Input, OnInit} from '@angular/core';
 import {FaceSnapModel} from '../models/face-snap-model';
-import {NgStyle} from '@angular/common';
+import {NgClass, NgStyle} from '@angular/common';
 
 @Component({
   selector: 'app-face-snap',
   imports: [
-    NgStyle
+    NgStyle,
+    NgClass
   ],
   templateUrl: './face-snap.html',
   styleUrl: './face-snap.scss'
