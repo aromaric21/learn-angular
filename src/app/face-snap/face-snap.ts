@@ -1,6 +1,6 @@
 import {Component, Input, OnInit} from '@angular/core';
 import {FaceSnapModel} from '../models/face-snap-model';
-import {LowerCasePipe, NgClass, NgStyle, TitleCasePipe, UpperCasePipe} from '@angular/common';
+import {DatePipe, LowerCasePipe, NgClass, NgStyle, TitleCasePipe, UpperCasePipe} from '@angular/common';
 
 @Component({
   selector: 'app-face-snap',
@@ -9,7 +9,8 @@ import {LowerCasePipe, NgClass, NgStyle, TitleCasePipe, UpperCasePipe} from '@an
     NgClass,
     UpperCasePipe,
     LowerCasePipe,
-    TitleCasePipe
+    TitleCasePipe,
+    DatePipe
   ],
   templateUrl: './face-snap.html',
   styleUrl: './face-snap.scss'
