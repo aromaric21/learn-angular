@@ -1,6 +1,7 @@
 import {Component, Input, OnInit} from '@angular/core';
 import {FaceSnapModel} from '../models/face-snap-model';
 import {
+  CurrencyPipe,
   DatePipe,
   DecimalPipe,
   LowerCasePipe,
@@ -21,7 +22,8 @@ import {
     TitleCasePipe,
     DatePipe,
     DecimalPipe,
-    PercentPipe
+    PercentPipe,
+    CurrencyPipe
   ],
   templateUrl: './face-snap.html',
   styleUrl: './face-snap.scss'
@@ -31,7 +33,7 @@ export class FaceSnap implements OnInit{
 
   snapButtonText!: string;
   userHasSnapped!: boolean;
-  myPercentage= 0.3376;
+  myPrice= 336.75;
 
   ngOnInit() {
 
