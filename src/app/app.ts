@@ -22,14 +22,14 @@ export class App implements OnInit{
       'Mon meilleur ami depuis toujours !',
       'https://cdn.pixabay.com/photo/2015/05/31/16/03/teddy-bear-792273_1280.jpg',
       new Date(),
-      5
+      35
     ),
       new FaceSnapModel(
       'Three Rock Mountain',
       'Un endroit magnifique pour les randonnées !',
       'https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Three_Rock_Mountain_Southern_Tor.jpg/1920px-Three_Rock_Mountain_Southern_Tor.jpg',
       new Date(),
-      26
+      326
     ),
       new FaceSnapModel(
       'Un bon repas',
