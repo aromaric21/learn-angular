@@ -14,10 +14,6 @@ export class App implements OnInit{
 
   faceSnaps! : FaceSnapModel[];
 
-  // mySnap!: FaceSnapModel;
-  // myOtherSnap!: FaceSnapModel;
-  // myLastSnap!: FaceSnapModel;
-
   ngOnInit() {
 
     this.faceSnaps =[
