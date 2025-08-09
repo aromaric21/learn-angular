@@ -14,23 +14,11 @@ import {FaceSnapsService} from '../services/face-snaps.service';
 export class FaceSnapList implements OnInit{
 
   faceSnaps! : FaceSnapModel[];
-  //private destroy$!: Subject<boolean>;
 
   constructor(private faceSnapsService: FaceSnapsService) {}
 
   ngOnInit() {
 
-    //this.destroy$ = new Subject<boolean>();
-    this.faceSnaps = this.faceSnapsService.getFaceSnaps();
-
-    /*interval(1000).pipe(
-      takeUntil(this.destroy$),
-      tap(console.log)
-    ).subscribe();*/
+    this.faceSnaps = this.faceSnapsService.getAllFaceSnaps();
   }
-
-  /*ngOnDestroy() {
-    this.destroy$.next(true);
-  }*/
-
 }
