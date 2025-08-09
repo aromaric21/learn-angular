@@ -1,7 +1,6 @@
 import {Component, Input} from '@angular/core';
 import {FaceSnapModel} from '../models/face-snap-model';
 import {
-  NgClass,
   UpperCasePipe
 } from '@angular/common';
 import {Router} from '@angular/router';
@@ -9,7 +8,6 @@ import {Router} from '@angular/router';
 @Component({
   selector: 'app-face-snap',
   imports: [
-    NgClass,
     UpperCasePipe,
   ],
   templateUrl: './face-snap.html',
